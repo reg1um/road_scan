@@ -22,7 +22,7 @@ classifiers = [
 
 dependencies = [
     "numpy>=1.24.0",
-    "opencv-python>=4.8.0",
+    "opencv-contrib-python>=4.8.0",  # Full OpenCV with GUI support (not headless)
     "ultralytics>=8.0.0",
 ]
 
